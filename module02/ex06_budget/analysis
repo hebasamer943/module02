@@ -1,0 +1,96 @@
+1. SPENDING BY CATEGORY
+
+All amounts are in EUR. Income is excluded from expenses.
+
+| Category                   | 3 months ago | 2 months ago | Last month | Total     |
+|----------------------------|--------------|--------------|------------|-----------|
+| Housing & Utilities        |     2,205.40 |     2,212.10 |   2,198.60 |  6,616.10 |
+| Groceries                  |       570.95 |       847.60 |     578.60 |  1,997.15 |
+| Transport & Fuel           |       164.40 |       208.80 |     164.40 |    537.60 |
+| Leisure, Fitness & Childcare|       91.00 |       387.90 |      45.00 |    523.90 |
+| Insurance                  |       134.00 |       134.00 |     134.00 |    402.00 |
+| Telecom & Subscriptions    |       120.97 |       120.97 |     153.96 |    395.90 |
+| Dining & School Canteen     |       186.00 |         0.00 |     182.00 |    368.00 |
+| Education & Moving         |         0.00 |         0.00 |     142.50 |    142.50 |
+| Health & Pharmacy          |        23.80 |         0.00 |      15.40 |     39.20 |
+| Total                      |     3,496.52 |     3,911.37 |   3,614.46 | 11,022.35 |
+
+Monthly income: EUR 6,000.00
+Total income over 3 months: EUR 18,000.00
+Net cash flow: 18,000.00 - 11,022.35 = EUR 6,977.65
+
+Manual verification:
+Housing & Utilities (3 months ago):
+2,050.00 + 60.00 + 95.40 = EUR 2,205.40
+
+All actual debits, including suspected duplicates,
+are included in the historical spending totals.
+
+
+2. ANOMALIES
+
+| Date                    | Label                  | Amount (EUR) | Problem                  |
+|-------------------------|------------------------|--------------|--------------------------|
+| 2 months ago, Day 14    | Hyperion Supermarket   |       132.40 | Suspected double charge  |
+| All 3 months, Day 12    | StreamGalaxy           |        12.99 | Possible extra subscription |
+| Last month, Day 12      | StreamGalaxy           |         3.00 | Price increase: 12.99 to 15.99 |
+| All 3 months, Day 7 & 8 | Home Insurance         |        80.00 | Possible overlapping coverage |
+| Last month, Day 14      | Galactic Prime         |        29.99 | New recurring subscription |
+
+The suspected duplicate charges should be checked with
+the bank or service provider before requesting a refund.
+Insurance coverage should be checked before cancellation.
+
+
+3. SAVINGS
+
+| Saving                        | Calculation  | Gain over a year (EUR) |
+|-------------------------------|--------------|------------------------|
+| Cancel extra StreamGalaxy     | 12.99 x 12   |                 155.88 |
+| Remove overlapping insurance  | 38.00 x 12   |                 456.00 |
+| Cancel Galactic Prime         | 29.99 x 12   |                 359.88 |
+| Total potential savings       | 80.98 x 12   |                 971.76 |
+
+Insurance savings depend on confirming overlapping
+coverage. StreamGalaxy savings depend on verifying
+and cancelling the extra subscription.
+
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
+| Item                 | Monthly amount (EUR) | Comment                       |
+|----------------------|----------------------|-------------------------------|
+| Rent                 |             1,650.00 | New rent including charges    |
+| Electricity          |                95.37 | Three-month average           |
+| Home Insurance       |                42.00 | Subject to coverage review    |
+| Spacecar Insurance   |                54.00 | Existing monthly cost         |
+| Groceries            |               621.58 | Adjusted three-month average  |
+| Dining Out           |                86.00 | Three-month average           |
+| Fuel                 |                83.20 | Three-month average           |
+| Telecom              |                85.00 | Broadband and mobile plans    |
+| Streaming & Music    |                25.98 | 15.99 + 9.99                  |
+| Health & Pharmacy    |                13.07 | Three-month average           |
+| Family Leisure       |               129.63 | Average excluding old gym     |
+| Total                |             2,885.83 | Estimated monthly expenses    |
+
+Expenses removed:
+- Light City residence parking: EUR 60/month.
+- Light City transport passes: EUR 96/month.
+- Light City gym: EUR 45/month.
+- Light City school canteen.
+- Moving boxes and one-off school supplies.
+- Extra StreamGalaxy, Galactic Prime and overlapping
+  insurance, subject to verification.
+
+Assumptions:
+- Grocery spending excludes the suspected EUR 132.40
+  duplicate, assuming it is confirmed.
+- Electricity is budgeted separately as a precaution.
+- Insurance savings require confirmation of coverage.
+- Replacement costs for local services on Magrathea
+  are unknown and are not included.
+- Household income is assumed to remain unchanged.
+
+Estimated monthly income: EUR 6,000.00
+Estimated monthly expenses: EUR 2,885.83
+Estimated monthly surplus: EUR 3,114.17
